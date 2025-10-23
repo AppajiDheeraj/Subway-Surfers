@@ -13,7 +13,7 @@ A Python-based computer vision system that uses **MediaPipe Pose** to recognize 
 
 This project is designed to be extended to play endless runner games using your body:
 
-| Game             | Gesture           | Action Triggered         |
+| Game             | Gesture           | Action Triggered          |
 |------------------|-------------------|---------------------------|
 | Subway Surfers   | Jump               | Character jumps          |
 |                  | Crouch             | Character rolls          |
