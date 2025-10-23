@@ -9,7 +9,7 @@ A Python-based computer vision system that uses **MediaPipe Pose** to recognize 
 
 ---
 
-## 🎮 Use Case: Play Games with Your Body!
+## 🎮 Use Case: Play Games with Your Body and !
 
 This project is designed to be extended to play endless runner games using your body:
 
@@ -93,3 +93,4 @@ Built using:
 - OpenCV
 
 - PyAutoGUI
+Gestures
