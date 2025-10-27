@@ -26,7 +26,7 @@ This project is designed to be extended to play endless runner games using your 
 ---
 
 
-## 📦 Features
+## 📦 Features and implementation
 
 - ✅ Real-time pose tracking using **MediaPipe**
 - 👐 Hand gesture detection (joined / not joined)
